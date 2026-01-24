@@ -12,6 +12,10 @@ This repository contains **SQL queries written by me** to practice and demonstra
 * Aggregate functions (COUNT, AVG, MIN, MAX)
 * GROUP BY & HAVING
 * Calculated columns (CASE, IF)
+* SQL Joins
+* Cross Joins
+* Analytics on Tables
+* Joining More Than Two Tables
 * Real-world movie dataset use cases
 
 ## Folder Structure
